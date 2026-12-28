@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "interactor-lasso-guest"
+abstract: "The lasso as a godot-sandbox guest: picking a far target by a pointing cone, with Lean tests of its math."
+type: software
+authors:
+  - family-names: "Lee"
+    given-names: "K. S. Ernest (iFire)"
+license: MIT
+repository-code: "https://github.com/V-Sekai-fire/interactor-lasso-guest"
