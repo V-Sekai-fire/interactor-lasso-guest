@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# RISCV64_SYSROOT=<repository-riscv64-sysroot> [GUEST_RUNTIME_ROOT=<contract-guest-runtime>] [PRECISION=single|double] ./build.sh
+# RISCV64_SYSROOT=<repository-riscv64-sysroot> [GUEST_RUNTIME_ROOT=<contract-runtime-guest>] [PRECISION=single|double] ./build.sh
 set -euo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
