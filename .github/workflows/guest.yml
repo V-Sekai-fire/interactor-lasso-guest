@@ -33,7 +33,7 @@ jobs:
           path: weft/3-interactor/lasso
       - uses: actions/checkout@v4
         with:
-          repository: V-Sekai-fire/contract-guest-runtime
+          repository: V-Sekai-fire/contract-runtime-guest
           ref: ${{ env.GUEST_RUNTIME_SHA }}
           path: weft/2-contract/guest-runtime
       - uses: actions/checkout@v4

@@ -21,7 +21,7 @@ def cppUnder (dir : FilePath) : IO (Array FilePath) := do
 -- for the guest, plus the shim.
 extern_lib lasso_ffi pkg := do
   let root := pkg.dir / ".." / ".."
-  -- The godot-lite shim is contract-guest-runtime's, a sibling checkout in the manifest layout.
+  -- The godot-lite shim is contract-runtime-guest's, a sibling checkout in the manifest layout.
   let runtime := root / ".." / ".." / "2-contract" / "guest-runtime"
   let gdl := runtime / "guest" / "godot_lite"
   let core := runtime / "vendor" / "godot-core-subset"
