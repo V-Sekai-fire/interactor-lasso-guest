@@ -8,6 +8,12 @@ The lasso snaps a pointer to a distant target inside a cone. `cmake/lasso.cmake`
 
 ## Build and run
 
+```sh
+tools/build.sh --precision double --out build
+```
+
+This writes one ELF for the precision, single or double, with a list of the commits it was built against and the licences of what is linked into it. It finds `contract-runtime-guest` and `repository-riscv64-sysroot` through `GUEST_RUNTIME_ROOT` and `RISCV64_SYSROOT`, or under `WEFT_ROOT`, the goal manifest's workspace.
+
 From `tests/lasso`, with `contract-runtime-guest` checked out at its goal-manifest path:
 
     lake build
